@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+        <title>Frappe Blog</title>
+        <description>Read what's happening at Frappe</description>
+        <link>https://frappe.io/blog</link>
+        <lastBuildDate>2025-12-23 19:52:16.937249</lastBuildDate>
+        <pubDate>2025-12-23 19:52:16.937249</pubDate>
+        <ttl>1800</ttl>
+		<item>
+			        <title>Long-form content in a short-form world</title>
+			        <description>We&apos;ve made depth inconvenient and moving on effortless. </description>
+			        <link>https://frappe.io/blog/marketing/long-form-in-a-short-form-world</link>
+			        <guid>long-form-in-a-short-form-world</guid>
+			        <pubDate>2025-12-23</pubDate>
+		</item><item>
+			        <title>Rise of the Frappe community in South Africa</title>
+			        <description>From history to community: Frappe takes root in South Africa.</description>
+			        <link>https://frappe.io/blog/community/rise-of-the-frappe-community-in-south-africa</link>
+			        <guid>rise-of-the-frappe-community-in-south-africa</guid>
+			        <pubDate>2025-12-15</pubDate>
+		</item><item>
+			        <title>Evolving Frappe&apos;s ORM for security and flexibility</title>
+			        <description>Story of improving Frappe&apos;s ORM over the last four years</description>
+			        <link>https://frappe.io/blog/engineering/evolving-frappes-orm-for-security-and-flexibility</link>
+			        <guid>evolving-frappes-orm-for-security-and-flexibility</guid>
+			        <pubDate>2025-12-08</pubDate>
+		</item><item>
+			        <title>A Journey to Indonesia. Discovering Nusantara and Frappe Community</title>
+			        <description>A journey to Indonesia for the first Frappe Local Conference, where strengthening the community and exploring parallels with India went hand in hand</description>
+			        <link>https://frappe.io/blog/conference/indonesia-nusantara-land-of-islands</link>
+			        <guid>visit-to-land-of-islands</guid>
+			        <pubDate>2025-11-28</pubDate>
+		</item><item>
+			        <title>Why the numbers don&apos;t add up</title>
+			        <description>Marketing through stories, not metrics. </description>
+			        <link>https://frappe.io/blog/marketing/why-the-numbers-dont-add-up</link>
+			        <guid>why-the-numbers-dont-add-up</guid>
+			        <pubDate>2025-11-28</pubDate>
+		</item><item>
+			        <title>Product Updates for November 2025</title>
+			        <description>The countdown to Version 16 has begun!</description>
+			        <link>https://frappe.io/blog/product-updates/product-updates-for-november-2025</link>
+			        <guid>product-updates-for-november-2025</guid>
+			        <pubDate>2025-11-28</pubDate>
+		</item><item>
+			        <title>Leadership update: Ankush as CTO</title>
+			        <description>In our bid to become a &quot;serious engineering company&quot;, Ankush takes up the role of Chief Technology Officer</description>
+			        <link>https://frappe.io/blog/meet-the-team/leadership-update-ankush-as-cto</link>
+			        <guid>leadership-update-ankush-as-cto</guid>
+			        <pubDate>2025-11-14</pubDate>
+		</item><item>
+			        <title>From the land of pyramids</title>
+			        <description>Cairo, Egypt - the perfect home for our very first Frappeverse Middle East.</description>
+			        <link>https://frappe.io/blog/community/from-the-land-of-pyramids</link>
+			        <guid>from-the-land-of-pyramids</guid>
+			        <pubDate>2025-11-10</pubDate>
+		</item><item>
+			        <title>It&apos;s not writing</title>
+			        <description>Ars est celare artem</description>
+			        <link>https://frappe.io/blog/culture/its-not-writing</link>
+			        <guid>its-not-writing</guid>
+			        <pubDate>2025-11-07</pubDate>
+		</item><item>
+			        <title>Your ethics can take you places</title>
+			        <description>“I’d rather lose a job than lose my principles” says Ankita Roychoudhary, Partner Manager at Frappe.</description>
+			        <link>https://frappe.io/blog/meet-the-team/your-ethics-can-take-you-places</link>
+			        <guid>your-ethics-can-take-you-places</guid>
+			        <pubDate>2025-11-04</pubDate>
+		</item><item>
+			        <title>Product Updates for October 2025</title>
+			        <description>It&apos;s time for your monthly dose of Frappe</description>
+			        <link>https://frappe.io/blog/product-updates/product-updates-for-october-2025</link>
+			        <guid>product-updates-for-october-2025</guid>
+			        <pubDate>2025-10-30</pubDate>
+		</item><item>
+			        <title>The community type</title>
+			        <description>There&apos;s something grounding about being surrounded by people who just…get it.
+</description>
+			        <link>https://frappe.io/blog/community/the-community-type</link>
+			        <guid>the-community-type</guid>
+			        <pubDate>2025-10-29</pubDate>
+		</item><item>
+			        <title>The story behind Frappe at Global Fintech Fest 2025</title>
+			        <description>Between the scramble for a booth space, design tweaks, and numerous “why open source?” conversations, we found ourselves on a global stage.</description>
+			        <link>https://frappe.io/blog/events/the-story-behind-frappe-at-gff-2025</link>
+			        <guid>the-story-behind-frappe-at-gff-2025</guid>
+			        <pubDate>2025-10-17</pubDate>
+		</item><item>
+			        <title>Reimagining Frappe Drive</title>
+			        <description>With team management, powerful S3 integration, and a new Writer, Drive v0.3 is finally here.</description>
+			        <link>https://frappe.io/blog/product-stories/reimagining-frappe-drive</link>
+			        <guid>drive-v03</guid>
+			        <pubDate>2025-10-10</pubDate>
+		</item><item>
+			        <title>Orphan Workers Society</title>
+			        <description>It really takes a village of workers to make our servers slow. </description>
+			        <link>https://frappe.io/blog/engineering/orphan-workers-society</link>
+			        <guid>orphan-workers-society</guid>
+			        <pubDate>2025-10-08</pubDate>
+		</item><item>
+			        <title>The only way to grow is to let go: Abdul Shajeer’s story with Wahni IT Solutions </title>
+			        <description>Our culture is not corporate, it’s communal.  </description>
+			        <link>https://frappe.io/blog/partner-success-stories/the-only-way-to-grow-is-to-let-go-abdul-shajeer’s-story-with-wahni-it-solutions</link>
+			        <guid>the-only-way-to-grow-is-to-let-go-abdul-shajeer’s-story-with-wahni-it-solutions</guid>
+			        <pubDate>2025-10-08</pubDate>
+		</item><item>
+			        <title>Building a self-sustaining open source business</title>
+			        <description>My thoughts about open-source sustainability from Frappe&apos;s journey of sustenance, growth and profitability. Reflections post IndiaFOSS 2025 conference.</description>
+			        <link>https://frappe.io/blog/community/building-a-self-sustaining-open-source-business</link>
+			        <guid>building-a-self-sustaining-open-source-business</guid>
+			        <pubDate>2025-10-05</pubDate>
+		</item><item>
+			        <title>Product Updates for September 2025</title>
+			        <description>Aftermath of Frappeverse</description>
+			        <link>https://frappe.io/blog/product-updates/product-updates-for-september-2025</link>
+			        <guid>product-updates-for-september-2025</guid>
+			        <pubDate>2025-09-30</pubDate>
+		</item><item>
+			        <title>Reflections from Frappeverse 2025</title>
+			        <description>Frappeverse 2025 was one of those rare moments in my life when things fell into place.</description>
+			        <link>https://frappe.io/blog/community/reflections-from-frappeverse-2025</link>
+			        <guid>reflections-from-frappeverse-2025</guid>
+			        <pubDate>2025-09-20</pubDate>
+		</item><item>
+			        <title>Are the Deers Chaotic?</title>
+			        <description>Every river connects to the ocean.</description>
+			        <link>https://frappe.io/blog/engineering/are-the-deers-chaotic</link>
+			        <guid>are-the-deers-chaotic</guid>
+			        <pubDate>2025-09-02</pubDate>
+		</item>
+</channel>
+</rss>
